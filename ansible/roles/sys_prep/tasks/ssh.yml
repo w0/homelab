@@ -1,0 +1,5 @@
+---
+- name: Copy SSH authorized keys for {{ ansible_user }}
+  ansible.posix.authorized_key:
+    user: "{{ ansible_user }}"
+    key: "{{ sys_prep_authorized_keys | join('\n') }}"

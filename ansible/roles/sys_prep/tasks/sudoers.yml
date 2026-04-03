@@ -1,0 +1,8 @@
+---
+- name: Enable password less sudo for {{ ansible_user }}
+  community.general.sudoers:
+    name: "{{ ansible_user }}"
+    commands: ALL
+    user: "{{ ansible_user }}"
+    state: present
+    nopassword: true

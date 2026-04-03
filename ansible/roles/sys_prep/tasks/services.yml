@@ -1,0 +1,7 @@
+---
+- name: Enable services
+  ansible.builtin.service:
+    name: "{{ item }}"
+    enabled: true
+    state: started
+  loop: "{{ sys_prep_services }}"

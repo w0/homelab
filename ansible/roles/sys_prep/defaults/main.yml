@@ -1,0 +1,11 @@
+---
+sys_prep_packages:
+  - curl
+  - nfs-common
+  - open-iscsi
+
+sys_prep_authorized_keys:
+  - ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIDqtnl5f/YM2Ud6ytpATOXJmeoDNgJhNkAs4GvWft1z/
+
+sys_prep_services:
+  - iscsid
